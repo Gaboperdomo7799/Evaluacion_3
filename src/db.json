@@ -1,0 +1,37 @@
+{
+
+ "Productos":[
+        {
+            "id":1,
+            "nombre":"seiya",
+            "precio": "200",
+            "imagen":""
+
+    },
+     {
+            "id":2,
+            "nombre":"seiya",
+            "precio": 200,
+            "imagen":""
+
+    },
+     {
+            "id":3,
+            "nombre":"seiya",
+            "precio": 200,
+            "imagen":""
+
+    }, {
+            "id":3,
+            "nombre":"seiya",
+            "precio": 200,
+            "imagen":""
+
+    }
+
+ 
+]
+
+}
+
+   

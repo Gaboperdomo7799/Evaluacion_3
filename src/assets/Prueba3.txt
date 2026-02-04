@@ -1,0 +1,5 @@
+Para esta evaluación práctica, deberás desarrollar la aplicación web "TiendaModa" mostrada en la imagen, implementando un sistema de gestión de productos completo. El proyecto integrará un frontend en React con Tailwind CSS para la interfaz de usuario y un backend simulado con JSON Server que actuará como tu base de datos y API. Deberás crear dos vistas principales: una página de catálogo para los clientes (con sección hero, productos destacados y sus respectivos nombres y precios) y un panel de administración con una tabla que permita realizar operaciones CRUD (Crear, Leer, Actualizar y Eliminar) sobre los productos. La comunicación entre el frontend y el backend se realizará mediante peticiones HTTP (fetch), y todos los cambios deben persistir en un archivo db.json.
+
+La base de datos en db.json debe contener un recurso principal llamado "productos", que será un array de objetos. Cada producto debe tener los siguientes campos: nombre, precio, imagen. 
+
+
